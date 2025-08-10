@@ -1,0 +1,40 @@
+.parent_box {
+  width: 250px;
+  height: 250px;
+  border: 5px orange solid;
+  margin: 50px auto;
+  position: relative;
+}
+
+.round_circle {
+  width: 50px;
+  height: 50px;
+  border-radius: 50px;
+  border: red solid 5px;
+  position: absolute;
+}
+
+.child_1 {
+  top: -30px;
+  left: -30px;
+}
+.child_2 {
+  bottom: -30px;
+  left: -30px;
+}
+.child_3 {
+  bottom: -30px;
+  right: -30px;
+}
+.child_4 {
+  top: -30px;
+  right: -30px;
+}
+.child_5 {
+  top: 105px;
+  right: -100px;
+}
+.child_6 {
+  top: 105px;
+  left: -100px;
+}
